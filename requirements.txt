@@ -1,0 +1,8 @@
+# NetWatch - Network Security Toolkit
+# No external dependencies required — uses Python standard library only.
+# Python 3.10+ recommended.
+
+# Optional: for future enhancements
+# python-nmap>=0.7.1      # Nmap integration
+# rich>=13.0.0            # Enhanced terminal output
+# reportlab>=4.0.0        # PDF report generation
